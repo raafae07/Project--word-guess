@@ -8,7 +8,7 @@ word_list = [
 
 word = random.choice(word_list)
 guessedWord = ['_'] * len(word)
-attempts = 7
+attempts = 10
 
 print("Welcome to the Computer Science Word Guessing Game!")
 
